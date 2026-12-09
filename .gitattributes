@@ -1,0 +1,19 @@
+* -text
+/README.md text eol=lf
+/README.zh-CN.md text eol=lf
+/THIRD_PARTY.md text eol=lf
+/THIRD_PARTY.zh-CN.md text eol=lf
+/UPSTREAM.md text eol=lf
+/UPSTREAM.zh-CN.md text eol=lf
+/docs/ASSETS.md text eol=lf
+/docs/ASSETS.zh-CN.md text eol=lf
+/docs/BUILD.md text eol=lf
+/docs/BUILD.zh-CN.md text eol=lf
+/docs/USAGE.md text eol=lf
+/docs/USAGE.zh-CN.md text eol=lf
+/main/assets/README.md text eol=lf
+/main/assets/README.zh-CN.md text eol=lf
+/simu/README.md text eol=lf
+/simu/README.zh-CN.md text eol=lf
+/simu/debugger/README.md text eol=lf
+/simu/debugger/README.zh-CN.md text eol=lf

@@ -1,0 +1,24 @@
+build/
+build-*/
+managed_components/
+.venv/
+__pycache__/
+*.py[cod]
+sdkconfig
+sdkconfig.old
+components/*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Separately licensed artwork and locally generated pixel data.
+/main/assets/images/screensaver/Cat Sprite Sheet.png
+/main/assets/images/screensaver/frames/
+/main/assets/res_c/image_cat_*.c
+
+# Windows fallback copies; Git link entries are retained separately.
+/simu/apps/
+/simu/assets/
+/simu/.prepared-*
